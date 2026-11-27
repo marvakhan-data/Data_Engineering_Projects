@@ -6,7 +6,7 @@ This project takes daily e-commerce order CSV exports and processes them through
 
 ## Architecture Overview
 
-![pipeline](/images/pipeline_structure.png)
+![pipeline](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/E%20Commerce%20Analytics%20Project/images/pipeline_structure.png)
 
 The pipeline reads raw CSV files incrementally from a Unity Catalog landing volume and transforms them across three layers:
 
