@@ -2,7 +2,7 @@
 
 ## Overview
 
-![sales_overview](/images/sales_overview.png)
+![sales_overview](../images/sales_overview.png)
 
 After going through our 2025–2026 E-Commerce Sales Analytics Dashboard, the numbers look solid overall. We brought in **\$5.87M** in total delivered revenue from about **1.2k** delivered orders (**3.65k** units sold), which puts our Average Order Value (AOV) at a healthy **\$4.87k**.
 
@@ -10,7 +10,7 @@ What stands out most is how well our revenue is spread across both big metros an
 
 ## Key Numbers at a Glance
 
-![orders_and_payment](/images/orders_and_payments.png)
+![orders_and_payment](../images/orders_and_payments.png)
 
 * **Total Delivered Revenue:** \$5.87M
 
@@ -24,7 +24,7 @@ What stands out most is how well our revenue is spread across both big metros an
 
 ## What the Data is Telling Us
 
-![ranking orders](/images/ranking%20orders.png)
+![ranking orders](../images/ranking%20orders.png)
 
 ### 1. Products & Categories
 
