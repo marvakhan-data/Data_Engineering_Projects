@@ -42,7 +42,7 @@ The pipeline reads raw CSV files incrementally from a Unity Catalog landing volu
 
 ```
 
-![repository](/images/repository_structure.png)
+![repository](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/E%20Commerce%20Analytics%20Project/images/repository_structure.png)
 ## Tech Stack
 
 * Platform: Databricks (Unity Catalog)
