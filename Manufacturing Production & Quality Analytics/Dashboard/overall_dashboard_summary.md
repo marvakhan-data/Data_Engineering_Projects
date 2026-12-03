@@ -53,7 +53,7 @@
 - **Categories:** Electrical largest (~35-38%); Mechanical and Metal Components about 30% each.
 - **Products:** Sensor Module ~121k (highest); Hydraulic Valve ~97k (lowest).
 
-![Production Overview](/images/production%20overview.png)
+![Production Overview](../images/production%20overview.png)
 
 
 ### Machine Performance
@@ -64,7 +64,7 @@
 - **Highest downtime:** Packaging-11 (~1.84k min), Assembly-10 (~1.78k), Assembly-06 (~1.72k), Molding-12 (~1.62k).
 
 
-![Machine Performance](/images/machine%20overview.png)
+![Machine Performance](../images/machine%20overview.png)
 
 ### Quality & Downtime Analysis
 - 18.57k defective of 629.93k inspected .
@@ -73,7 +73,7 @@
 - About half of downtime comes from material shortage, operator delay and tool change (all controllable).
 
 
-![Analysis](/images/quality.png)
+![Analysis](../images/quality.png)
 
 ---
 
