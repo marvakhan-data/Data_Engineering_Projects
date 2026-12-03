@@ -39,8 +39,7 @@ Duplicates: **all copies** of a duplicated ID are rejected.
 **Totals:**
 
 
-[totals](/Manufacturing%20Production%20&%20Quality%20Analytics/images/totals.png)
-
+![totals](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Manufacturing%20Production%20%26%20Quality%20Analytics/images/alltotal.png)
 
 
 
