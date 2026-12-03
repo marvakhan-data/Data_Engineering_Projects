@@ -82,7 +82,7 @@ Manufacturing Production & Quality Analytics/
 
 
 
-![repository](../images/repository%20structure.png)
+![repository](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Manufacturing%20Production%20%26%20Quality%20Analytics/images/repository%20structure.png)
 
 
 
