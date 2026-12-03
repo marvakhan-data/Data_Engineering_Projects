@@ -60,7 +60,7 @@ These tables provide business-ready information for reporting and analysis.
 
 The pipeline uses Lakeflow Spark Declarative Pipelines to process data through Bronze, Silver, and Gold layers. Databricks Workflows is used for orchestration and validation.
 
-![Pipeline Structure](/images/pipeline%20structure.png)
+![Pipeline Structure](../images/pipeline%20structure.png)
 
 ## Repository Structure
 
@@ -82,7 +82,7 @@ Manufacturing Production & Quality Analytics/
 
 
 
-![repository](/images/repository%20structure.png)
+![repository](../images/repository%20structure.png)
 
 
 
