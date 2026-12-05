@@ -30,17 +30,16 @@ Duplicates: **all copies** of a duplicated ID are rejected.
 
 ## 3. Reconciliation checks
 
-**Row counts :**
-
-[row count](/Manufacturing%20Production%20&%20Quality%20Analytics/images/totals.png)
-
-
-
 **Totals:**
 
+![row count](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Manufacturing%20Production%20%26%20Quality%20Analytics/images/totals.png)
 
-[totals](/Manufacturing%20Production%20&%20Quality%20Analytics/images/totals.png)
 
+
+**rows count:**
+
+
+![totals](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Manufacturing%20Production%20%26%20Quality%20Analytics/images/alltotal.png)
 
 
 
