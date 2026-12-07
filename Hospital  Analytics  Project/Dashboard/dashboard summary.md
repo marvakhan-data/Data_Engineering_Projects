@@ -19,7 +19,7 @@ I built this 3-page dashboard in Databricks AI/BI using the Gold tables (`gold_a
 
 ## 2. Doctors and Bed Use
 
-![Pipeline Structure](
+![Doctors](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Hospital%20%20Analytics%20%20Project/images/doctors.png)
 
 
 
