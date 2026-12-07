@@ -4,6 +4,9 @@ I built this 3-page dashboard in Databricks AI/BI using the Gold tables (`gold_a
 
 ## 1. Appointment Experience
 
+![Pipeline Structure]
+
+
 * **Total Appointments:** 2,958 (shown as 2.96k)
 * **Completed Appointments:** 2,347 (shown as 2.35k)
 * **No-Show Rate:** 10.31%
@@ -16,6 +19,10 @@ I built this 3-page dashboard in Databricks AI/BI using the Gold tables (`gold_a
 
 ## 2. Doctors and Bed Use
 
+![Pipeline Structure](
+
+
+
 * **Total Doctors:** 36
 * **Average Consultation Time:** 24.72 minutes
 * **Total Admissions:** 676
@@ -27,6 +34,10 @@ I built this 3-page dashboard in Databricks AI/BI using the Gold tables (`gold_a
 * **Ward Usage & Stay Hours:** General and Surgical wards had the most admissions, while ICU (147.4 hours) and Surgical (110.4 hours) patients stayed the longest.
 
 ## 3. Billing and Collections
+
+![Pipeline Structure](
+
+
 
 * **Total Billed:** $42.39M ($42,389,839.91)
 * **Insurance Covered:** $25.17M ($25,174,987.62)
