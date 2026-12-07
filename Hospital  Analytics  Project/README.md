@@ -8,13 +8,13 @@ I wanted to solve a common reporting problem for a multi-branch hospital group (
 
 I structured the project using the **Medallion Architecture** (Bronze, Silver, and Gold):
 
-![Pipeline Structure](./images/pipeline_structure.png)
-*(Add screenshot of the Lakeflow SDP pipeline graph here)*
+![Pipeline Structure](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Hospital%20%20Analytics%20%20Project/images/pipeline.png)
+
 
 * **Landing Zone:** Uploaded the four raw CSV files (`patients.csv`, `appointments.csv`, `admissions.csv`, and `billing.csv`) into a Unity Catalog Volume (`/Volumes/healthcare/healthcare_schema/landing/`).
-* **Bronze Layer (`01_bronze.py`):** Used Auto Loader (`cloudFiles`) to ingest the raw CSVs as strings without changing any source values, while adding `ingestion_timestamp` and `source_file_name`.
-* **Silver Layer (`02_silver.py`):** Cleaned extra spaces, standardized text casing, safely parsed dates, timestamps, and numbers, and checked for duplicate IDs and rule violations. Good rows go into `silver_*` tables, and bad rows go into `silver_*_rejected` tables with the exact reason they failed.
-* **Gold Layer (`03_gold.py`):** Built four aggregated tables (`gold_appointment_performance`, `gold_doctor_workload`, `gold_bed_utilization`, and `gold_billing_summary`) to power the dashboard.
+* **Bronze Layer (`Bronze.py`):** Used Auto Loader (`cloudFiles`) to ingest the raw CSVs as strings without changing any source values, while adding `ingestion_timestamp` and `source_file_name`.
+* **Silver Layer (`Silver.py`):** Cleaned extra spaces, standardized text casing, safely parsed dates, timestamps, and numbers, and checked for duplicate IDs and rule violations. Good rows go into `silver_*` tables, and bad rows go into `silver_*_rejected` tables with the exact reason they failed.
+* **Gold Layer (`Gold.py`):** Built four aggregated tables (`gold_appointment_performance`, `gold_doctor_workload`, `gold_bed_utilization`, and `gold_billing_summary`) to power the dashboard.
 
 ## Project Files
 
