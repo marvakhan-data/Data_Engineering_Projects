@@ -4,7 +4,7 @@ I built this 3-page dashboard in Databricks AI/BI using the Gold tables (`gold_a
 
 ## 1. Appointment Experience
 
-![Pipeline Structure]
+![Appointment](https://github.com/marvakhan-data/Data_Engineering_Projects/blob/main/Hospital%20%20Analytics%20%20Project/images/appointment.png)
 
 
 * **Total Appointments:** 2,958 (shown as 2.96k)
